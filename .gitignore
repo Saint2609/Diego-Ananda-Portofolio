@@ -1,0 +1,12 @@
+# Old files not used by the site
+_archive/
+*.mp4
+template.png
+website.png
+i_putu_diego_ananda_gusci_resume.pdf
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
