@@ -34,10 +34,12 @@
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+/* slide-ins start off-screen; clip on html too, or iOS Safari lets the page pan sideways */
+html, body { overflow-x: hidden; overflow-x: clip; }
 body {
   margin: 0; background: var(--bg); color: var(--fg);
   font: 400 1rem/1.7 var(--font);
-  -webkit-font-smoothing: antialiased; overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
   transition: background-color .4s var(--ease), color .4s var(--ease);
 }
 img { display: block; max-width: 100%; height: auto; }
